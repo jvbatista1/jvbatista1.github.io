@@ -1,0 +1,16 @@
+---
+title: "Pra crescer tem que poupar (?)"
+description: "O que um modelo de 70 anos tem a dizer sobre o Brasil"
+author:
+  - name: Victor Batista
+    url: https://jvbatista1.github.io/
+    langid: pt
+date: 12/07/2026
+categories: [macro]
+format: html
+draft: true
+---
+
+Economistas como Samuel Pessoa quando são perguntados sobre comparações do Brasil com a China são muito enfáticos em apontar que os níveis de poupança chineses são absurdamente grandes desde antes do país se industrializar (entrevista no Opera Mundi). E o modelo mais clássico da macroeconomia, o modelo de crescimento de Solow corrobora tal opinião.
+
+Entretando, sabemos que é um modelo tão ridiculamente simples que é difícil de defender qualquer posição, a favor ou contra a poupança doméstica somente com ele. Nesse texto eu quero mostrar como a poupança vai se modificando a medida que acresentamos mais hipóteses: capital humano, progresso tecnológico e crescimento endógeno. E reafirmar a questão: realmente se nós tivéssemos uma poupança maior cresceríamos mais? E em um país marcado por desigualdade social, isso é possível?

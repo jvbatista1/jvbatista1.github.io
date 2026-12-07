@@ -1,8 +1,17 @@
 ---
-title: "E vamos à Bahia!"
+title: "Como ir de Fortaleza à Alicante"
+description: "Um relato sobre meu processo de começar um doutorado na Espanha"
+author:
+  - name: Victor Batista
+    url: https://jvbatista1.github.io/
+    langid: pt
+date: 04/29/2026
+categories: [pessoal]
 format: html
 draft: true
 ---
+
+
 
 # Sobre a vida
 
